@@ -1,0 +1,36 @@
+
+> webapp@0.0.0 lint
+> eslint .
+
+
+C:\Users\Owner\OneDrive\デスクトップ\test\webapp\app.vanilla.js
+    5:5   error  'allProperties' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+   10:10  error  'initMap' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                 no-unused-vars
+   11:15  error  'google' is not defined                                                                        no-undef
+   39:22  error  'google' is not defined                                                                        no-undef
+   50:34  error  'reject' is defined but never used                                                             no-unused-vars
+  121:24  error  'google' is not defined                                                                        no-undef
+  138:36  error  'google' is not defined                                                                        no-undef
+  143:40  error  'google' is not defined                                                                        no-undef
+  154:40  error  'google' is not defined                                                                        no-undef
+
+C:\Users\Owner\OneDrive\デスクトップ\test\webapp\src\App.jsx
+   28:19  error    'checkAndMarkNewItems' is defined but never used. Allowed unused vars must match /^[A-Z_]/u                   no-unused-vars
+  151:10  error    'itemsAtLocation' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u               no-unused-vars
+  155:10  error    'historyOpen' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                   no-unused-vars
+  155:23  error    'setHistoryOpen' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                no-unused-vars
+  186:6   warning  React Hook useMemo has an unnecessary dependency: 'items'. Either exclude it or remove the dependency array   react-hooks/exhaustive-deps
+  405:6   warning  React Hook useEffect has a missing dependency: 'positions'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  408:9   error    'transactionTypes' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u              no-unused-vars
+
+C:\Users\Owner\OneDrive\デスクトップ\test\webapp\src\mapper.js
+   2:10  error  'parsePrice' is defined but never used. Allowed unused vars must match /^[A-Z_]/u        no-unused-vars
+   2:22  error  'parseArea' is defined but never used. Allowed unused vars must match /^[A-Z_]/u         no-unused-vars
+   2:33  error  'parseBuiltYear' is defined but never used. Allowed unused vars must match /^[A-Z_]/u    no-unused-vars
+   2:49  error  'parseWalkMinutes' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+   2:67  error  'parseFloor' is defined but never used. Allowed unused vars must match /^[A-Z_]/u        no-unused-vars
+  25:9   error  Duplicate key 'raw_grid'                                                                 no-dupe-keys
+  82:57  error  Irregular whitespace not allowed                                                         no-irregular-whitespace
+
+✖ 23 problems (21 errors, 2 warnings)
+

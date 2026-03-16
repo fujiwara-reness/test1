@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REINS Map Visualization</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Maps API -->
+  <script
+    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDFWtaTW_Eg1EdeyJmb3Faws4TcLZuV7_8&libraries=places"></script>
+</head>
+
+<body>
+  <div id="container">
+    <div id="sidebar">
+      <h2>REINS Mapper</h2>
+
+      <div id="upload-section">
+        <div id="drop-zone">
+          <p>JSONファイルをここにドロップ<br>またはクリックして選択</p>
+          <input type="file" id="file-input" accept=".json" style="display:none">
+        </div>
+        <div id="status-msg"></div>
+      </div>
+
+      <div id="stats-section">
+        <p>読込件数: <span id="count-total">0</span></p>
+        <p>新着件数: <span id="count-new" class="badge-new">0</span></p>
+        <button id="clear-storage" class="btn-secondary">保存データをクリア</button>
+      </div>
+
+      <div id="property-list">
+        <!-- List items will go here -->
+      </div>
+    </div>
+    <div id="map"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+
+</html>

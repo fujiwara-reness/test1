@@ -1,0 +1,138 @@
+
+// --- HOMES History Aggregation Logic ---
+
+// Parse "2024年1月" -> Date object
+function parseHomesDate(periodStr) {
+    if (!periodStr) return null;
+    const match = periodStr.match(/(\d{4})年(\d{1,2})月/);
+    if (!match) return null;
+    return new Date(parseInt(match[1]), parseInt(match[2]) - 1, 1);
+}
+
+// Check if d2 is the next month after d1
+function isNextMonth(d1, d2) {
+    if (!d1 || !d2) return false;
+    // Normalize to 1st of month just in case
+    const c1 = new Date(d1.getFullYear(), d1.getMonth(), 1);
+    const c2 = new Date(d2.getFullYear(), d2.getMonth(), 1);
+    
+    // Add 1 month to c1
+    c1.setMonth(c1.getMonth() + 1);
+    
+    return c1.getTime() === c2.getTime();
+}
+
+/**
+ * Aggregates HOMES history data.
+ * Rules:
+ * 1. Same Floor AND Same Area = Same Room candidate
+ * 2. Consecutive months (no gaps) = Same Listing Period
+ * 3. Aggregated record shows period range and price range
+ */
+export function aggregateHomesHistory(history) {
+    if (!history || history.length === 0) return [];
+
+    // Helper to extract key features
+    const getKey = (item) => `${item.floor}_${item.area}`;
+
+    // 1. Sort by Key (Floor/Area) then Period (Ascending)
+    // We need ascending period to check for consecutive months easily
+    const sorted = [...history].sort((a, b) => {
+        const keyA = getKey(a);
+        const keyB = getKey(b);
+        if (keyA !== keyB) return keyA.localeCompare(keyB);
+        
+        const dateA = parseHomesDate(a.period);
+        const dateB = parseHomesDate(b.period);
+        return (dateA && dateB) ? dateA - dateB : 0;
+    });
+
+    const aggregated = [];
+    let currentGroup = [];
+
+    for (let i = 0; i < sorted.length; i++) {
+        const item = sorted[i];
+        
+        if (currentGroup.length === 0) {
+            currentGroup.push(item);
+            continue;
+        }
+
+        const lastItem = currentGroup[currentGroup.length - 1];
+        const lastDate = parseHomesDate(lastItem.period);
+        const currentDate = parseHomesDate(item.period);
+
+        // Check if "Same Room" (Floor & Area)
+        const isSameRoom = getKey(lastItem) === getKey(item);
+        
+        // Check if "Consecutive Month"
+        const isConsecutive = isSameRoom && isNextMonth(lastDate, currentDate);
+
+        if (isConsecutive) {
+            // Add to current group
+            currentGroup.push(item);
+        } else {
+            // Close current group and start new
+            aggregated.push(createAggregatedRecord(currentGroup));
+            currentGroup = [item];
+        }
+    }
+
+    // Push the last group
+    if (currentGroup.length > 0) {
+        aggregated.push(createAggregatedRecord(currentGroup));
+    }
+
+    // Finally, sort descending by period (newest first) for display
+    return aggregated.sort((a, b) => {
+        const dateA = parseHomesDate(a.periodStart); // or periodEnd? usually order by latest
+        const dateB = parseHomesDate(b.periodStart);
+        // Compare by latest date (periodEnd)
+        const endA = parseHomesDate(a.periodEnd);
+        const endB = parseHomesDate(b.periodEnd);
+        return (endB && endA) ? endB - endA : 0;
+    });
+}
+
+function createAggregatedRecord(items) {
+    if (items.length === 1) {
+        return items[0]; // No aggregation needed
+    }
+
+    const first = items[0];
+    const last = items[items.length - 1];
+    
+    // Check for price changes
+    // items are sorted by date asc, so iterate to see flow
+    const priceChanges = [];
+    let lastPrice = parsePrice(first.price);
+
+    items.forEach(item => {
+        const p = parsePrice(item.price);
+        if (p !== lastPrice) {
+            // Price changed
+            // Actually we might want to store all prices or just changes
+            // Let's store the full detailed history in 'items' anyway
+        }
+        lastPrice = p;
+    });
+
+    const startPrice = first.price;
+    const endPrice = last.price;
+    const hasPriceChange = startPrice !== endPrice || items.some(i => i.price !== startPrice);
+
+    return {
+        isAggregated: true,
+        periodStart: first.period,
+        periodEnd: last.period,
+        period: `${first.period}〜${last.period}`, // For display compatibility
+        priceStart: startPrice,
+        priceEnd: endPrice,
+        price: hasPriceChange ? `${startPrice}→${endPrice}` : startPrice, // For display compatibility
+        floor: first.floor,
+        area: first.area,
+        layout: first.layout,
+        items: items.reverse(), // Reverse to show newest first in detail view
+        hasPriceChange: hasPriceChange
+    };
+}

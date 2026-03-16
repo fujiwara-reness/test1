@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(cd \"/mnt/c/Users/Owner/OneDrive/デスクトップ/test/webapp\" && timeout 60 node_modules/.bin/vite build 2>&1)",
+      "Bash(which node:*)",
+      "Bash(bash:*)",
+      "Bash(cp:*)",
+      "Bash(apt list --installed)",
+      "Bash(snap list)",
+      "Bash(tail:*)",
+      "Bash(pkill:*)",
+      "Bash(lsof:*)",
+      "Bash(kill:*)"
+    ]
+  }
+}

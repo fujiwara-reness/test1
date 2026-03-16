@@ -1,0 +1,500 @@
+﻿rationRunner.java:66)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:166)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.cal
+l(DefaultBuildOperatio
+nRunner.java:53)
+	at org.gradle.api.int
+ernal.tasks.execution.
+EventFiringTaskExecute
+r.execute(EventFiringT
+askExecuter.java:52)
+	at org.gradle.executi
+on.plan.DefaultNodeExe
+cutor.executeLocalTask
+Node(DefaultNodeExecut
+or.java:55)
+	at org.gradle.executi
+on.plan.DefaultNodeExe
+cutor.execute(DefaultN
+odeExecutor.java:34)
+	at org.gradle.executi
+on.taskgraph.DefaultTa
+skExecutionGraph$Invok
+eNodeExecutorsAction.e
+xecute(DefaultTaskExec
+utionGraph.java:355)
+	at org.gradle.executi
+on.taskgraph.DefaultTa
+skExecutionGraph$Invok
+eNodeExecutorsAction.e
+xecute(DefaultTaskExec
+utionGraph.java:343)
+	at org.gradle.executi
+on.taskgraph.DefaultTa
+skExecutionGraph$Build
+OperationAwareExecutio
+nAction.lambda$execute
+$0(DefaultTaskExecutio
+nGraph.java:339)
+	at org.gradle.interna
+l.operations.CurrentBu
+ildOperationRef.with(C
+urrentBuildOperationRe
+f.java:84)
+	at org.gradle.executi
+on.taskgraph.DefaultTa
+skExecutionGraph$Build
+OperationAwareExecutio
+nAction.execute(Defaul
+tTaskExecutionGraph.ja
+va:339)
+	at org.gradle.executi
+on.taskgraph.DefaultTa
+skExecutionGraph$Build
+OperationAwareExecutio
+nAction.execute(Defaul
+tTaskExecutionGraph.ja
+va:328)
+	at org.gradle.executi
+on.plan.DefaultPlanExe
+cutor$ExecutorWorker.e
+xecute(DefaultPlanExec
+utor.java:459)
+	at org.gradle.executi
+on.plan.DefaultPlanExe
+cutor$ExecutorWorker.r
+un(DefaultPlanExecutor
+.java:376)
+	at org.gradle.executi
+on.plan.DefaultPlanExe
+cutor.process(DefaultP
+lanExecutor.java:111)
+	at org.gradle.executi
+on.taskgraph.DefaultTa
+skExecutionGraph.execu
+teWithServices(Default
+TaskExecutionGraph.jav
+a:146)
+	at org.gradle.executi
+on.taskgraph.DefaultTa
+skExecutionGraph.execu
+te(DefaultTaskExecutio
+nGraph.java:131)
+	at org.gradle.executi
+on.SelectedTaskExecuti
+onAction.execute(Selec
+tedTaskExecutionAction
+.java:35)
+	at org.gradle.executi
+on.BuildOperationFirin
+gBuildWorkerExecutor$E
+xecuteTasks.call(Build
+OperationFiringBuildWo
+rkerExecutor.java:54)
+	at org.gradle.executi
+on.BuildOperationFirin
+gBuildWorkerExecutor$E
+xecuteTasks.call(Build
+OperationFiringBuildWo
+rkerExecutor.java:43)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$Cal
+lableBuildOperationWor
+ker.execute(DefaultBui
+ldOperationRunner.java
+:209)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$Cal
+lableBuildOperationWor
+ker.execute(DefaultBui
+ldOperationRunner.java
+:204)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:66)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:166)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.cal
+l(DefaultBuildOperatio
+nRunner.java:53)
+	at org.gradle.executi
+on.BuildOperationFirin
+gBuildWorkerExecutor.e
+xecute(BuildOperationF
+iringBuildWorkerExecut
+or.java:40)
+	at org.gradle.interna
+l.build.DefaultBuildLi
+fecycleController.lamb
+da$executeTasks$10(Def
+aultBuildLifecycleCont
+roller.java:313)
+	at org.gradle.interna
+l.model.StateTransitio
+nController.doTransiti
+on(StateTransitionCont
+roller.java:276)
+	at org.gradle.interna
+l.model.StateTransitio
+nController.lambda$try
+Transition$8(StateTran
+sitionController.java:
+187)
+	at org.gradle.interna
+l.work.DefaultSynchron
+izer.withLock(DefaultS
+ynchronizer.java:45)
+	at org.gradle.interna
+l.model.StateTransitio
+nController.tryTransit
+ion(StateTransitionCon
+troller.java:187)
+	at org.gradle.interna
+l.build.DefaultBuildLi
+fecycleController.exec
+uteTasks(DefaultBuildL
+ifecycleController.jav
+a:304)
+	at org.gradle.interna
+l.build.DefaultBuildWo
+rkGraphController$Defa
+ultBuildWorkGraph.runW
+ork(DefaultBuildWorkGr
+aphController.java:220
+)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.lambda$with
+LocksAcquired$0(Defaul
+tWorkerLeaseService.ja
+va:269)
+	at org.gradle.interna
+l.work.ResourceLockSta
+tistics$1.measure(Reso
+urceLockStatistics.jav
+a:42)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.withLocksAc
+quired(DefaultWorkerLe
+aseService.java:267)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.withLocks(D
+efaultWorkerLeaseServi
+ce.java:259)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.runAsWorker
+Thread(DefaultWorkerLe
+aseService.java:127)
+	at org.gradle.composi
+te.internal.DefaultBui
+ldController.doRun(Def
+aultBuildController.ja
+va:181)
+	at org.gradle.composi
+te.internal.DefaultBui
+ldController.access$00
+0(DefaultBuildControll
+er.java:50)
+	at org.gradle.composi
+te.internal.DefaultBui
+ldController$BuildOpRu
+nnable.lambda$run$0(De
+faultBuildController.j
+ava:198)
+	at org.gradle.interna
+l.operations.CurrentBu
+ildOperationRef.with(C
+urrentBuildOperationRe
+f.java:84)
+	at org.gradle.composi
+te.internal.DefaultBui
+ldController$BuildOpRu
+nnable.run(DefaultBuil
+dController.java:198)
+	at org.gradle.interna
+l.concurrent.ExecutorP
+olicy$CatchAndRecordFa
+ilures.onExecute(Execu
+torPolicy.java:64)
+	at org.gradle.interna
+l.concurrent.AbstractM
+anagedExecutor$1.run(A
+bstractManagedExecutor
+.java:47)
+Caused by: org.gradle.
+internal.operations.Bu
+ildOperationInvocation
+Exception: Unable to d
+elete directory 'C:\Us
+ers\Owner\OneDrive\繝・せ
+繧ｯ繝医ャ繝予test\backend\bu
+ild\classes\java\main'
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.thr
+owAsBuildOperationInvo
+cationException(Defaul
+tBuildOperationRunner.
+java:197)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.acc
+ess$100(DefaultBuildOp
+erationRunner.java:24)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:75)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:166)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.run
+(DefaultBuildOperation
+Runner.java:47)
+	at org.gradle.interna
+l.execution.steps.Hand
+leStaleOutputsStep.cle
+anupStaleOutputs(Handl
+eStaleOutputsStep.java
+:101)
+	at org.gradle.interna
+l.execution.steps.Hand
+leStaleOutputsStep.exe
+cuteMutable(HandleStal
+eOutputsStep.java:75)
+	at org.gradle.interna
+l.execution.steps.Hand
+leStaleOutputsStep.exe
+cuteMutable(HandleStal
+eOutputsStep.java:43)
+	at org.gradle.interna
+l.execution.steps.Muta
+bleStep.execute(Mutabl
+eStep.java:25)
+	at org.gradle.interna
+l.execution.steps.Assi
+gnMutableWorkspaceStep
+.lambda$execute$0(Assi
+gnMutableWorkspaceStep
+.java:35)
+	at org.gradle.api.int
+ernal.tasks.execution.
+TaskExecution$4.withWo
+rkspace(TaskExecution.
+java:305)
+	at org.gradle.interna
+l.execution.steps.Assi
+gnMutableWorkspaceStep
+.execute(AssignMutable
+WorkspaceStep.java:31)
+	at org.gradle.interna
+l.execution.steps.Assi
+gnMutableWorkspaceStep
+.execute(AssignMutable
+WorkspaceStep.java:22)
+	at org.gradle.interna
+l.execution.steps.Choo
+sePipelineStep.execute
+(ChoosePipelineStep.ja
+va:40)
+	at org.gradle.interna
+l.execution.steps.Choo
+sePipelineStep.execute
+(ChoosePipelineStep.ja
+va:23)
+	at org.gradle.interna
+l.execution.steps.Exec
+uteWorkBuildOperationF
+iringStep.lambda$execu
+te$2(ExecuteWorkBuildO
+perationFiringStep.jav
+a:67)
+	at org.gradle.interna
+l.execution.steps.Exec
+uteWorkBuildOperationF
+iringStep.execute(Exec
+uteWorkBuildOperationF
+iringStep.java:67)
+	at org.gradle.interna
+l.execution.steps.Exec
+uteWorkBuildOperationF
+iringStep.execute(Exec
+uteWorkBuildOperationF
+iringStep.java:39)
+	at org.gradle.interna
+l.execution.steps.Iden
+tityCacheStep.execute(
+IdentityCacheStep.java
+:46)
+	at org.gradle.interna
+l.execution.steps.Iden
+tityCacheStep.execute(
+IdentityCacheStep.java
+:34)
+	at org.gradle.interna
+l.execution.steps.Iden
+tifyStep.execute(Ident
+ifyStep.java:44)
+	at org.gradle.interna
+l.execution.steps.Iden
+tifyStep.execute(Ident
+ifyStep.java:31)
+	at org.gradle.interna
+l.execution.impl.Defau
+ltExecutionEngine$1.ex
+ecute(DefaultExecution
+Engine.java:68)
+	at org.gradle.api.int
+ernal.tasks.execution.
+ExecuteActionsTaskExec
+uter.executeIfValid(Ex
+ecuteActionsTaskExecut
+er.java:132)
+	at org.gradle.api.int
+ernal.tasks.execution.
+ExecuteActionsTaskExec
+uter.execute(ExecuteAc
+tionsTaskExecuter.java
+:121)
+	at org.gradle.api.int
+ernal.tasks.execution.
+ProblemsTaskPathTracki
+ngTaskExecuter.execute
+(ProblemsTaskPathTrack
+ingTaskExecuter.java:4
+1)
+	at org.gradle.api.int
+ernal.tasks.execution.
+FinalizePropertiesTask
+Executer.execute(Final
+izePropertiesTaskExecu
+ter.java:46)
+	at org.gradle.api.int
+ernal.tasks.execution.
+ResolveTaskExecutionMo
+deExecuter.execute(Res
+olveTaskExecutionModeE
+xecuter.java:51)
+	at org.gradle.api.int
+ernal.tasks.execution.
+SkipTaskWithNoActionsE
+xecuter.execute(SkipTa
+skWithNoActionsExecute
+r.java:57)
+	at org.gradle.api.int
+ernal.tasks.execution.
+SkipOnlyIfTaskExecuter
+.execute(SkipOnlyIfTas
+kExecuter.java:74)
+	at org.gradle.api.int
+ernal.tasks.execution.
+CatchExceptionTaskExec
+uter.execute(CatchExce
+ptionTaskExecuter.java
+:36)
+	... 54 more
+Caused by: java.io.IOE
+xception: Unable to de
+lete directory 'C:\Use
+rs\Owner\OneDrive\繝・せ繧
+ｯ繝医ャ繝予test\backend\bui
+ld\classes\java\main'
+	at org.gradle.interna
+l.file.impl.DefaultDel
+eter.throwWithHelpMess
+age(DefaultDeleter.jav
+a:233)
+	at org.gradle.interna
+l.file.impl.DefaultDel
+eter.deleteRecursively
+(DefaultDeleter.java:1
+17)
+	at org.gradle.interna
+l.file.impl.DefaultDel
+eter.deleteRecursively
+(DefaultDeleter.java:7
+2)
+	at org.gradle.interna
+l.file.impl.DefaultDel
+eter.deleteRecursively
+(DefaultDeleter.java:6
+6)
+	at org.gradle.interna
+l.execution.steps.Hand
+leStaleOutputsStep$2.r
+un(HandleStaleOutputsS
+tep.java:106)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$1.e
+xecute(DefaultBuildOpe
+rationRunner.java:29)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$1.e
+xecute(DefaultBuildOpe
+rationRunner.java:26)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:66)
+	... 84 more
+
+
+BUILD FAILED in 7s
+1 actionable task: 1 executed
+Watched directory hierarchies: []

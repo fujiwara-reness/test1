@@ -1,0 +1,73 @@
+{
+  "manifest_version": 3,
+  "name": "REINS Property Scraper",
+  "version": "1.0",
+  "description": "Extract property data from REINS search results to JSON",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://system.reins.jp/*",
+    "*://*.reins.or.jp/*",
+    "*://*.homes.co.jp/*",
+    "*://*.athome.co.jp/*",
+    "*://*.suumo.jp/*",
+    "*://*.mansion-review.jp/*",
+    "http://localhost:9090/*",
+    "http://127.0.0.1:9090/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Export Properties"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://system.reins.jp/*",
+        "*://*.reins.or.jp/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    },
+    {
+      "matches": [
+        "*://*.homes.co.jp/archive/*"
+      ],
+      "js": [
+        "homes_content.js"
+      ]
+    },
+    {
+      "matches": [
+        "*://*.athome.co.jp/*"
+      ],
+      "js": [
+        "athome_content.js"
+      ]
+    },
+    {
+      "matches": [
+        "*://*.suumo.jp/library/*"
+      ],
+      "js": [
+        "suumo_content.js"
+      ]
+    },
+    {
+      "matches": [
+        "*://*.mansion-review.jp/*"
+      ],
+      "js": [
+        "mansion_review_content.js"
+      ],
+      "all_frames": true
+    }
+  ]
+}
